@@ -4,9 +4,10 @@
 3. Building for Linux (Optional)
 
 ## Creating Server Content
-1. [Creating an "Area"](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
-2. Creating Warps
-3. Creating & Modifying World Maps
+1. Areas, Warps & World Maps
+   * [Creating an "Area"](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
+   * Creating Warps
+   * Creating & Modifying World Maps
 4. Creating Items
 5. Creating Skills
 6. Creating Spells
