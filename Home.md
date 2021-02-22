@@ -1,5 +1,5 @@
 ## Getting Started with Hades
-1. Environment Requirements
+1. [Environment Requirements](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Environment-Requirements)
 2. Game Server Configuration
 3. Running the Game Server
 4. Building for Linux
