@@ -25,9 +25,24 @@ What are areas? Think of them as the configuration for maps. An area file will c
 * `"ScriptKey": null` **UPDATE AT LATER POINT**
 * `"ID": 3006` Map Id, also referenced in the map file name such as "lod1007.map"
 
-## Creating a new Area
+## Creating a New Area
 ### Things you need going in:
 1. Map ID you wish to create an area for
 2. The Width and Height of the map
 
-### 
+### Step-by-step Area Creation
+1. Ensure you have the Mapping Tool open
+2. Select "Browse for .map" button
+3. Navigate to ./database/server/maps
+4. Select the map you wish to create an area
+5. Insert the Width (found in Map Editor)
+6. Insert the Height (found in Map Editor)
+7. Insert the Map ID into the section "What is the Map's ID?"
+8. Insert the Music ID into the "What Music ID?" (not required)
+9. Ignore the "Navigation" section for now (Map Warp and World Map selections)
+10. Insert the desired name of the map in "What's the name of this new map?"
+11. Insert the desired content name into "Content Name? (friendly file name)" (no required)
+12. Click "Compile New Map"
+13. Click "Ok" on the pop up confirming the Area has been created.
+
+Congratulations! You just created your first Area for your Darkages Private Server! Check out how to create warps in the next guide.
