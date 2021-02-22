@@ -1,0 +1,1 @@
+* [Environment Requirments](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Environment-Requirements)
