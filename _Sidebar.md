@@ -5,9 +5,9 @@
 
 ## Creating Server Content
 1. Areas, Warps & World Maps
-   * [Creating an "Area"](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
+   * [Creating an Area](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
    * Creating Warps
-   * Creating & Modifying World Maps
+   * Creating World Maps
 4. Creating Items
 5. Creating Skills
 6. Creating Spells
