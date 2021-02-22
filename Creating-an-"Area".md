@@ -1,4 +1,3 @@
-# How to Create an "Area"
 What are areas? Think of them as the configuration for maps. An area file will contain the name of the map, its size (cols, rows), etc. In order to access a map, there must be an "area" file created for it.
 
 ## Getting Started
