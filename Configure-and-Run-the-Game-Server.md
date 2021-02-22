@@ -1,7 +1,7 @@
 ## Configure the Game Server
 1. Navigate to _./src_
 2. Open **Hades.sln**
-3. In the Solution Explorer on the Right hand side, open _LoruleConfig.json_
+3. In the Solution Explorer on the right hand side, open _LoruleConfig.json_
 4. Set the file paths to match your configuration
 5. Scroll down and search for _GameMasters_
 6. Add your desired character(s) name(s) into the list
