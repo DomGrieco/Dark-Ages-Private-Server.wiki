@@ -5,7 +5,7 @@
 4. Set the file paths to match your configuration
 5. Scroll down and search for _GameMasters_
 6. Add your desired character(s) name(s) into the list
-7. Make any additional modifications you desire to _LoruleConfig.json_
+7. Make any additional modifications you wish to _LoruleConfig.json_
 8. Save _LoruleConfig.json_
 
 ## Build the Game Server
