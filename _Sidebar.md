@@ -1,20 +1,20 @@
-## Getting Started
+## Getting Started with Hades
 1. [Environment Requirements](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Environment-Requirements)
 2. [Configure and Run the Game Server](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Configure-and-Run-the-Game-Server)
 3. Building for Linux (Optional)
 
 ## Creating Server Content
 1. Areas, Warps & World Maps
-   * [Creating an Area](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
-   * Creating Warps
-   * Creating World Maps
-4. Creating Items
-5. Creating Skills
-6. Creating Spells
-7. Creating Mundanes (NPCS)
-8. Creating Nations (Mileth, Tagor, etc)
-9. Creating Monsters
-10. Creating Popups
+   * [Area Template](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
+   * Warp Templates
+   * World Map Templates
+4. Item Templates
+5. [Skill Templates](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-Skill-Templates)
+6. Spell Templates
+7. Mundane (NPCS) Templates
+8. Nation (Mileth, Tagor, etc) Templates
+9. Monster Templates
+10. Popup Templates
 
 ## Scripting Server Content
 1. Scripting Skills
@@ -28,3 +28,4 @@
 2. Using the Mapping Tool
 3. Using the SpriteMaker
 4. Using the ArchiveTool
+
