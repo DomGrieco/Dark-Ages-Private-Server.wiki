@@ -5,16 +5,16 @@
 
 ## Creating Server Content
 1. Areas, Warps & World Maps
-   * [Creating an Area Template](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
-   * Creating Warp Templates
-   * Creating World Maps
-4. Creating Item Templates
-5. [Creating Skill Templates](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-Skill-Templates)
-6. Creating Spell Templates
-7. Creating Mundane (NPCS) Templates
-8. Creating Nation (Mileth, Tagor, etc) Templates
-9. Creating Monster Templates
-10. Creating Popup Templates
+   * [Area Template](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-an-%22Area%22)
+   * Warp Templates
+   * World Map Templates
+4. Item Templates
+5. [Skill Templates](https://github.com/DomGrieco/Dark-Ages-Private-Server/wiki/Creating-Skill-Templates)
+6. Spell Templates
+7. Mundane (NPCS) Templates
+8. Nation (Mileth, Tagor, etc) Templates
+9. Monster Templates
+10. Popup Templates
 
 ## Scripting Server Content
 1. Scripting Skills
