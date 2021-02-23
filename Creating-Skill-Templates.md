@@ -72,8 +72,3 @@ Populate your template accordingly and drop it into the _./database/server/templ
 | :--- | :--- | :--- |
 |"Item"| "Gargoyle Fiend's Skull"|Item required|
 |"AmountRequired"|1|Amount required|
-
-#Basics
-As you can see, there is quite a lot involved with creating a Skill Template. The template is what loads the skill into the game but the brains behind the skill itself will be stored in a script. This script can be located in your database/server directory or in Hades.Server.Base.Storage.locales.
-
-Populate your template accordingly and drop it into the ./database/server/templates/skills folder and you're good to go.
